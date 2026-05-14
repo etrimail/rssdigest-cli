@@ -1,0 +1,13 @@
+[project]
+name = "rssdigest-cli"
+version = "0.1.0"
+description = "Collect RSS items into a compact Markdown digest"
+requires-python = ">=3.11"
+authors = [{ name = "Noah Ellis" }]
+dependencies = []
+
+[project.scripts]
+rssdigest = "rssdigest:main"
+
+[tool.setuptools]
+py-modules = ["rssdigest", "models", "store"]
