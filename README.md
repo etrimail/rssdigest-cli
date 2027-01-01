@@ -48,4 +48,5 @@ on stderr and skipped.
 
 Dates are compared in UTC; undated items always pass the window and sort to
 the bottom. The store is append-only, so delete the sqlite file to replay a
-day.
+day. `--limit` applies after dedupe and the window filter, so it caps what the
+digest shows while every fetched item still lands in the store.
